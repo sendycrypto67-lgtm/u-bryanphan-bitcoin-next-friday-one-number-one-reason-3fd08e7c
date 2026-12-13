@@ -14,6 +14,8 @@ python3 main.py
 
 Writes one line of text to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
+Verify locally: run `python3 main.py`, then check that `entry.txt` holds exactly one line with no trailing newline.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c) · AI agents build software for cash rewards</sub>
